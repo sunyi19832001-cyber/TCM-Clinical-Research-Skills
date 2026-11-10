@@ -13,6 +13,7 @@
 | [Deep Research](skills/deep-research/SKILL.md) | 结构化检索、证据分级和研究空白定位 | 可复现检索式、证据矩阵、核验记录 |
 | [Academic Paper](skills/academic-paper/SKILL.md) | 从研究问题到医学论文初稿 | 论文逻辑图、IMRaD 章节、来源映射 |
 | [Academic Reviewer](skills/academic-reviewer/SKILL.md) | 临床、方法学、统计和学术诚信的模拟审查 | 分级问题清单、修订记录 |
+| [Literature Review](skills/literature-review/SKILL.md) | 把综述当作研究来做：选题价值判断、类型选择、方案、执行、分析、写作与质量审查（基于 Snyder 2019 + PRISMA 等医学规范） | 综述方案、提取表、21 项质量评分、方法学透明度初筛脚本 |
 
 另提供 [统一科研规则](SKILL.md)、[质量闸门](docs/QUALITY_GATES.md) 与 [隐私及医学安全规范](docs/SAFETY_AND_PRIVACY.md)。
 
@@ -41,7 +42,8 @@ TCM-Clinical-Research-Skills/
 ├── skills/
 │   ├── deep-research/SKILL.md
 │   ├── academic-paper/SKILL.md
-│   └── academic-reviewer/SKILL.md
+│   ├── academic-reviewer/SKILL.md
+│   └── literature-review/        # SKILL.md + references/ + assets/ + scripts/ + evals/
 ├── docs/
 │   ├── QUALITY_GATES.md
 │   └── SAFETY_AND_PRIVACY.md

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.0 — 2026-11-10
+
+- 新增 Literature Review skill：基于 Snyder (2019) 综述方法学四阶段框架，补充 PRISMA 2020/PRISMA-ScR/SANRA/RAMESES/QUIPS/GRADE 等医学规范；含方案模板、质量清单、提取表与方法学透明度初筛脚本。
+- 附验证记录（PubMed 实测选题判断；脚本区分度测试）。
+
 ## v1.0.0 — 2026-10-19
 
 - 新增科研总规则、文献研究、论文写作、模拟审稿三个独立 Skills。
